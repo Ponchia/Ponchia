@@ -20,10 +20,10 @@ stack. Start with the problem you have and follow that project's own quickstart.
 | Explain an existing chart, diagram, or interface with well-placed notes | **[Bronto Annotations](https://github.com/Ponchia/bronto-annotations)** — headless placement, connectors, and optional adapters | [Placement playground](https://ponchia.github.io/bronto-annotations/#playground) · [Editing example](https://ponchia.github.io/bronto-annotations/examples/react-incremental/) |
 | Build a dashboard, tool panel, or report with normal HTML | **[Bronto UI](https://github.com/Ponchia/bronto-ui)** — CSS-first building blocks, tokens, and optional JavaScript behaviors | [One-file example](https://ponchia.github.io/bronto-ui/demo/first-steps.html) · [Compositions](https://ponchia.github.io/bronto-ui/examples/) |
 | Embed editable diagrams and charts with previewable, guarded changes | **[Bronto Visual Models](https://github.com/Ponchia/bronto-visual-models)** — identified visual content with edit previews, replay, and undo | [Interactive demo](https://ponchia.github.io/bronto-visual-models/) · [First model](https://github.com/Ponchia/bronto-visual-models/blob/main/docs/getting-started.md) |
-| Keep a private, source-aware history of software and website activity | **[Bronto Pulse](https://github.com/Ponchia/bronto-pulse)** — analytics collection and evidence reports from existing sources | [Run the synthetic demo](https://github.com/Ponchia/bronto-pulse#run-the-complete-demo) · [Validation boundaries](https://github.com/Ponchia/bronto-pulse/blob/main/docs/validation.md) |
+| Compare releases across GitHub, npm and your website | **[Riscontro](https://github.com/Ponchia/riscontro)** — local analytics with a CLI, dashboard and read-only MCP server | [Run the synthetic demo](https://github.com/Ponchia/riscontro/blob/main/docs/evidence-demo.md) · [Validation boundaries](https://github.com/Ponchia/riscontro/blob/main/docs/validation.md) |
 
 UI and Annotations publish pre-1.0 releases; Layout and Visual Models are betas.
-Pulse is a public source preview with npm betas. Each repository documents its
+Riscontro is in public beta. Each repository documents its
 supported environments, current package, and limitations. Source documentation
 can be ahead of the published package.
 
